@@ -1,12 +1,12 @@
 #pragma once
 
-class Payments {
+class Payment {
 private:
     bool is_success;
     double amount_to_pay;
 
 public:
-    Payments(double total);
+    Payment(double total);
 
     double getAmountToPay() const;
     bool isPaid() const;
