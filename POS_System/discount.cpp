@@ -25,7 +25,7 @@ double Discount::applyDiscount(const Cart& cart, const std::string& enteredPromo
         double discountAmount = originalTotal * (discountPercentage / 100.0);
         double finalTotal = originalTotal - discountAmount;
 
-        std::cout << "Promocode applyed '" << enteredPromoCode << "': -"
+        std::cout << "Promocode applied '" << enteredPromoCode << "': -"
             << discountPercentage << "% (" << discountAmount << ")." << std::endl;
         return finalTotal;
     }

@@ -126,13 +126,13 @@
     <ClCompile Include="cart.cpp" />
     <ClCompile Include="discount.cpp" />
     <ClCompile Include="main.cpp" />
-    <ClCompile Include="payments.cpp" />
+    <ClCompile Include="payment.cpp" />
     <ClCompile Include="product.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="cart.h" />
     <ClInclude Include="discount.h" />
-    <ClInclude Include="payments.h" />
+    <ClInclude Include="payment.h" />
     <ClInclude Include="product.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
